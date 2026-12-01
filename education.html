@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Education</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%233e2723' stroke='%23f4c9d6' stroke-width='6'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='%23f4c9d6'>♥</text></svg>">
+
+    <!-- External CSS Utama & CSS Khas Education -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/education.css">
+
+    <!-- Google Fonts: Great Vibes, Cinzel & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+
+    <!-- Sticky Social Bar (Belah Kiri) -->
+    <div class="icon-bar">
+        <a href="https://www.instagram.com/_.alyshha" target="_blank" class="instagram" title="Follow Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@_alyshae" target="_blank" class="tiktok" title="Follow TikTok">
+            <img src="images/logo-tiktok.png" alt="TikTok">
+        </a>
+    </div>
+
+    <!-- Header & Navigation Bar (KEKAL SEBIJI ASAL TANPA UBAH FONT/NAV) -->
+    <header style="display: flex; justify-content: space-between; align-items: center;">
+        
+<!-- Tajuk Utama Beranimasi (W3Schools Style) -->
+<h1 style="font-family: 'Great Vibes', cursive; font-size: 38px; font-weight: normal; margin: 0; text-transform: none; color: #3e2723; animation: slideIn 1.5s ease-out;">
+    <marquee> alyshha's space</marquee>
+</h1>
+
+        <!-- Paparan Tarikh & Jam Aesthetic -->
+        <div class="aesthetic-clock-box">
+            <span id="tarikh" class="clock-date"></span>
+            <div class="clock-time-row">
+                <span class="clock-icon-circle">🕒</span>
+                <span id="jam"></span>
+            </div>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="education.html" class="active">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+
+        <!-- Kad Utama Education -->
+        <div class="education-wrapper">
+
+            <!-- Tajuk Atas -->
+            <div class="edu-header-text">
+                <p class="edu-subtitle">A JOURNEY THROUGH LEARNING</p>
+                <h2 class="edu-main-title">My Education</h2>
+                <p class="edu-tagline">Every step has shaped who I am today.</p>
+            </div>
+
+            <!-- 3 Kad Ringkasan (Semua Interaktif!) -->
+            <div class="edu-stats-grid">
+                <!-- KAD 1: KLIK UNTUK POPUP TIMELINE -->
+                <div class="edu-stat-card clickable-card"
+                     onclick="openEduTimeline()"
+                     role="button"
+                     tabindex="0"
+                     onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); openEduTimeline(); }">
+                    <span class="stat-number">01</span>
+                    <span class="stat-label">Academic Journey</span>
+                    <span class="stat-hint">CLICK TO VIEW TIMELINE →</span>
+                </div>
+
+                <!-- KAD 2: KLIK UNTUK SCROLL KE CORE SKILLS -->
+                <div class="edu-stat-card clickable-card"
+                     onclick="document.getElementById('core-skills-section').scrollIntoView({behavior: 'smooth'})"
+                     role="button"
+                     tabindex="0"
+                     onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); document.getElementById('core-skills-section').scrollIntoView({behavior: 'smooth'}); }">
+                    <span class="stat-number">02</span>
+                    <span class="stat-label">Core Skills</span>
+                    <span class="stat-hint">VIEW SKILLS ↓</span>
+                </div>
+
+                <!-- KAD 3: KLIK UNTUK SCROLL KE ACADEMIC HIGHLIGHTS -->
+                <div class="edu-stat-card clickable-card"
+                     onclick="document.getElementById('academic-highlights-section').scrollIntoView({behavior: 'smooth'})"
+                     role="button"
+                     tabindex="0"
+                     onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); document.getElementById('academic-highlights-section').scrollIntoView({behavior: 'smooth'}); }">
+                    <span class="stat-number">03</span>
+                    <span class="stat-label">Academic Highlights</span>
+                    <span class="stat-hint">DEAN'S LIST &amp; FOCUS ↓</span>
+                </div>
+            </div>
+
+            <!-- Gambar Estetik di Bawah 3 Kad -->
+            <div class="edu-banner-box">
+                <img src="images/edu-banner.png" alt="Aesthetic Study Space" class="edu-banner-img">
+            </div>
+            <p class="edu-banner-caption">MY STORY · MY PATH · MY FUTURE</p>
+
+            <hr class="soft-divider">
+
+           <!-- BAHAGIAN BAWAH: CORE SKILLS & ACADEMIC HIGHLIGHTS -->
+            <div class="edu-details-grid">
+
+                <!-- KOTAK KIRI: CORE SKILLS (CUSTOM ::MARKER - TANPA PERCENT) -->
+                <div id="core-skills-section" class="edu-info-card">
+                    <div class="edu-card-header">
+                        <h3>1. Core Skills</h3>
+                        <span>PERSONAL STRENGTHS</span>
+                    </div>
+
+                    <ul class="custom-marker-list">
+                        <li><strong>Information &amp; Records Management:</strong> Capable of organizing, classifying, and maintaining physical and digital records systematically.</li>
+                        <li><strong>Research &amp; Critical Thinking:</strong> Skilled in gathering reliable information, analyzing sources, and synthesizing findings effectively.</li>
+                        <li><strong>Digital &amp; Creative Literacy:</strong> Adaptable with productivity tools, digital content creation, and basic web design.</li>
+                        <li><strong>Teamwork &amp; Communication:</strong> Collaborative team player with strong presentation skills and attention to detail.</li>
+                        <li><strong>Time Management &amp; Adaptability:</strong> Able to manage multiple tasks independently and meet deadlines consistently.</li>
+                    </ul>
+                </div>
+                
+
+                <!-- KOTAK KANAN: ACADEMIC HIGHLIGHTS & GAMBAR SIJIL DEKAN -->
+                <div id="academic-highlights-section" class="edu-info-card">
+                    <div class="edu-card-header">
+                        <h3>2. Academic Highlights</h3>
+                        <span>ACHIEVEMENTS</span>
+                    </div>
+
+                    <dl class="academic-dl">
+                        <dt class="dl-title-row">
+                            <span>Dean's List — Semester 1</span>
+                            <span class="gpa-badge">GPA 3.67</span>
+                        </dt>
+                        <dd>First Dean's List recognition during my initial semester in Diploma in Information Management at UiTM Segamat.</dd>
+
+                        <dt class="dl-title-row">
+                            <span>Dean's List — Semester 2</span>
+                            <span class="gpa-badge">GPA 3.62</span>
+                        </dt>
+                        <dd>Maintained consistent academic excellence and strong coursework performance across core information subjects.</dd>
+
+                        <dt class="dl-title-row">
+                            <span>Dean's List — Semester 4</span>
+                            <span class="gpa-badge highest-gpa">★ GPA 3.78</span>
+                        </dt>
+                        <dd>Achieved my highest semester GPA through consistent dedication, hard work, and commitment across various areas of Information Management.</dd>
+                    </dl>
+
+                    <!-- Susunan 2 Polaroid Bertindih (Sijil Dekan) -->
+                    <div class="polaroid-stack-wrapper">
+                        <!-- POLAROID 1 (ATAS) -->
+                        <div class="polaroid-card polaroid-top" onclick="openCertModal('images/sijil-dekan.png', 'Dean\'s List Award Certificate — UiTM Segamat')">
+                            <img src="images/sijil-dekan.png" alt="Dean's List Certificate 1">
+                            <span class="polaroid-caption">Dean's List Award</span>
+                        </div>
+
+                        <!-- POLAROID 2 (BAWAH BERTINDIH) -->
+                        <div class="polaroid-card polaroid-bottom" onclick="openCertModal('images/sijil-dekan-2.png', 'Academic Achievement — Diploma in Information Management')">
+                            <img src="images/sijil-dekan-2.png" alt="Dean's List Certificate 2">
+                            <span class="polaroid-caption">UiTM Segamat</span>
+                        </div>
+                    </div>
+                    <p class="polaroid-hint">✨ Click any polaroid to enlarge certificate</p>
+                </div>
+
+            </div>
+
+            <!-- Anchor Link ke Atas -->
+            <div style="text-align: center;">
+                <a href="#top" class="back-to-top">↑ Back to Top</a>
+            </div>
+
+        </div>
+
+        <!-- =========================================================
+             POP-UP MODAL: MY LEARNING JOURNEY TIMELINE (1, 2, 3)
+             ========================================================= -->
+        <div id="eduTimelineModal" class="edu-modal" hidden>
+            <div class="timeline-modal-box">
+                <button type="button" class="timeline-close" onclick="closeEduTimeline()">&times;</button>
+
+                <div class="timeline-modal-header">
+                    <span>CHAPTERS OF MY LIFE</span>
+                    <h2>My Learning Journey</h2>
+                    <p>From my first classroom to higher education.</p>
+                </div>
+
+                <div class="timeline-list">
+
+                    <!-- 1. SEKOLAH RENDAH: SK DEMANG TAHA -->
+                    <div class="timeline-row">
+                        <div class="timeline-marker-col">
+                            <span class="timeline-num">1</span>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-card">
+                            <img src="images/skdta.png" alt="SK Demang Taha" class="timeline-photo">
+                            <span class="timeline-year-badge">2013 – 2018</span>
+                            <span class="timeline-stage">01 · Primary School</span>
+                            <h3>SK Demang Taha</h3>
+                            <p>Where it all began — my first steps into formal education, where I built foundational knowledge, cherished childhood friendships, and essential learning habits.</p>
+                            <a href="https://www.google.com/maps/place/SK+Demang+Taha/data=!4m2!3m1!1s0x0:0x557bf094277f6ad1?sa=X&ved=1t:2428&ictx=111"
+                               target="_blank"
+                               class="map-link">
+                                📍 School location · View on Google Maps ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 2. SEKOLAH MENENGAH: SMK GHAFAR BABA -->
+                    <div class="timeline-row">
+                        <div class="timeline-marker-col">
+                            <span class="timeline-num">2</span>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-card">
+                            <img src="images/sgb.png" alt="SMK Ghafar Baba" class="timeline-photo">
+                            <span class="timeline-year-badge">2019 – 2023</span>
+                            <span class="timeline-stage">02 · Secondary School</span>
+                            <h3>SMK Ghafar Baba</h3>
+                            <p>A meaningful chapter of growth and self-discovery, where I explored diverse subjects, developed leadership confidence, and prepared myself for university life.</p>
+                            <a href="https://www.google.com/maps/place/Sekolah+Menengah+Kebangsaan+Ghafar+Baba/data=!4m2!3m1!1s0x0:0xd39888eefc7e8d25?sa=X&ved=1t:2428&ictx=111"
+                               target="_blank"
+                               class="map-link">
+                                📍 School location · View on Google Maps ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3. UNIVERSITI: UITM CAWANGAN JOHOR, KAMPUS SEGAMAT -->
+                    <div class="timeline-row">
+                        <div class="timeline-marker-col">
+                            <span class="timeline-num">3</span>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-card">
+                            <img src="images/uitmj.png" alt="UiTM Cawangan Johor Kampus Segamat" class="timeline-photo">
+                            <span class="timeline-year-badge">2024 – Present</span>
+                            <span class="timeline-stage">03 · University (Higher Education)</span>
+                            <h3>UiTM Cawangan Johor, Kampus Segamat</h3>
+                            <p>Currently pursuing a <strong>Diploma in Information Management</strong>, honing my skills in web content design, digital information systems, and independent academic research.</p>
+                            <a href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/data=!4m2!3m1!1s0x0:0xc0dfa5fe6922a589?sa=X&ved=1t:2428&ictx=111"
+                               target="_blank"
+                               class="map-link">
+                                📍 Campus location · View on Google Maps ↗
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 25px 0;">
+        <p>&copy; 2026 PORTFOLIO ALISS ALISHA . All Rights Reserved.</p>
+        <p><small>Last Updated: October 2026</small></p>
+    </footer>
+
+    <!-- POP-UP ZOOM GAMBAR POLAROID SIJIL DEKAN -->
+        <div id="certZoomModal" class="edu-modal" hidden onclick="if(event.target===this) closeCertModal()">
+            <div style="position: relative; max-width: 680px; width: 100%; background: #fcf8f6; padding: 18px; border-radius: 16px; border: 2px solid #f4c9d6; text-align: center;">
+                <button type="button" class="timeline-close" onclick="closeCertModal()">&times;</button>
+                <img id="zoomedCertImg" src="" alt="Enlarged Certificate" style="width: 100%; max-height: 75vh; object-fit: contain; border-radius: 10px; margin-top: 8px;">
+                <p id="zoomedCertTitle" style="font-family: 'Cinzel', serif; font-weight: 700; color: #3e2723; margin: 12px 0 4px 0;"></p>
+            </div>
+        </div>
+
+    <!-- Script JavaScript -->
+    <script>
+        // 1. JAM & TARIKH
+        function kemaskiniMasa() {
+            const masaSekarang = new Date();
+            const pilihanTarikh = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' };
+            const tarikhFormat = masaSekarang.toLocaleDateString('en-US', pilihanTarikh);
+            const jamFormat = masaSekarang.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            document.getElementById('tarikh').innerText = tarikhFormat;
+            document.getElementById('jam').innerText = jamFormat;
+        }
+        kemaskiniMasa();
+        setInterval(kemaskiniMasa, 1000);
+
+        
+
+        // 3. POP-UP TIMELINE EDUCATION
+        function openEduTimeline() {
+            document.getElementById("eduTimelineModal").hidden = false;
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeEduTimeline() {
+            document.getElementById("eduTimelineModal").hidden = true;
+            document.body.style.overflow = "";
+        }
+
+        document.getElementById("eduTimelineModal").addEventListener("click", function(event) {
+            if (event.target === this) {
+                closeEduTimeline();
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                const modal = document.getElementById("eduTimelineModal");
+                if (!modal.hidden) {
+                    closeEduTimeline();
+                }
+            }
+        });
+
+        // 4. POP-UP ZOOM POLAROID SIJIL DEKAN
+        function openCertModal(imgSrc, titleText) {
+            document.getElementById("zoomedCertImg").src = imgSrc;
+            document.getElementById("zoomedCertTitle").innerText = titleText;
+            document.getElementById("certZoomModal").hidden = false;
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeCertModal() {
+            document.getElementById("certZoomModal").hidden = true;
+            document.body.style.overflow = "";
+        }
+
+    </script>
+
+</body>
+</html>

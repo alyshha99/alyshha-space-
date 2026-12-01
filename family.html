@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Family</title>
+    <title>Personal Portfolio | Family</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%233e2723' stroke='%23f4c9d6' stroke-width='6'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='%23f4c9d6'>♥</text></svg>">
+
+    <!-- External CSS Utama & CSS Khas Family -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/family.css">
+
+    <!-- Google Fonts: Great Vibes, Cinzel & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+
+    <!-- Sticky Social Bar (Belah Kiri) -->
+    <div class="icon-bar">
+        <a href="https://www.instagram.com/_.alyshha" target="_blank" class="instagram" title="Follow Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@_alyshae" target="_blank" class="tiktok" title="Follow TikTok">
+            <img src="images/logo-tiktok.png" alt="TikTok">
+        </a>
+    </div>
+
+    <!-- Header & Navigation Bar (KEKAL SEBIJI ASAL TANPA UBAH FONT/NAV) -->
+    <header style="display: flex; justify-content: space-between; align-items: center;">
+        
+<!-- Tajuk Utama Beranimasi (W3Schools Style) -->
+<h1 style="font-family: 'Great Vibes', cursive; font-size: 38px; font-weight: normal; margin: 0; text-transform: none; color: #3e2723; animation: slideIn 1.5s ease-out;">
+    <marquee> alyshha's space</marquee>
+</h1>
+
+        <!-- Paparan Tarikh & Jam Aesthetic -->
+        <div class="aesthetic-clock-box">
+            <span id="tarikh" class="clock-date"></span>
+            <div class="clock-time-row">
+                <span class="clock-icon-circle">🕒</span>
+                <span id="jam"></span>
+            </div>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="family.html" class="active">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+
+        <!-- Kad Utama Family -->
+        <div class="family-wrapper">
+            <!-- Ikon Bucu Kanan Atas -->
+            <div class="corner-scrapbook-badge" title="Alyshha's Family Scrapbook">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%233e2723'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>" alt="Family Heart Icon">
+            </div>
+
+            <!-- Tajuk Atas -->
+            <div class="fam-header-text">
+
+            <!-- Tajuk Atas -->
+            <div class="fam-header-text">
+                <p class="fam-subtitle">MY BIGGEST BLESSING</p>
+                <h2 class="fam-main-title">My Beloved Family</h2>
+                <p class="fam-tagline">A scrapbook of love, laughter, and the people who mean the world to me. (Click any photo to read our story)</p>
+            </div>
+
+            <!-- PAPAN SCRAPBOOK 5 POLAROID -->
+            <div class="scrapbook-board">
+
+                <!-- BARIS ATAS: 3 POLAROID -->
+                <div class="scrapbook-row-top">
+
+                    <!-- POLAROID 1: HARMONY (THE WHOLE FAMILY) -->
+                    <div class="fam-polaroid tilt-left"
+                         onclick="openFamModal(this)"
+                         data-word="My Beloved Family"
+                         data-title="My Forever Home &amp; Pillars"
+                         data-desc="Growing up in a lively family of five siblings has taught me the true meaning of togetherness. No matter how busy life gets, coming home to my parents and siblings always brings peace and warmth to my heart.">
+                        <div class="washi-tape"></div>
+                        <img src="images/family.png" alt="My Beloved Family">
+                        <span class="polaroid-word">My Beloved</span>
+                        <span class="polaroid-sub">OUR BIG FAMILY</span>
+                    </div>
+
+                    <!-- POLAROID 2: HAPPINESS (5 SIBLINGS) -->
+                    <div class="fam-polaroid tilt-center"
+                         onclick="openFamModal(this)"
+                         data-word="My Siblings"
+                         data-title="Four Siblings, Endless Laughter"
+                         data-desc="Being one of four siblings means there is never a dull moment! One of my siblings is already married with a lovely little family of their own, making our family gatherings even merrier and fuller of love.">
+                        <div class="washi-tape brown-tape"></div>
+                        <img src="images/family2.png" alt="Four Siblings">
+                        <span class="polaroid-word">My Siblings</span>
+                        <span class="polaroid-sub">4 SIBLINGS BOND</span>
+                    </div>
+
+                    <!-- POLAROID 3: AFFECTION (AISY & PIYAA) -->
+                    <div class="fam-polaroid tilt-right"
+                         onclick="openFamModal(this)"
+                         data-word="Affection"
+                         data-title="My Sweet Nieces: Aisy &amp; Piyaa"
+                         data-desc="Being an aunt to Aisy and Piyaa is one of my greatest joys. These two cheerful girls always brighten up the house with their sweet smiles, playful energy, and adorable stories.">
+                        <div class="washi-tape"></div>
+                        <img src="images/family3.png" alt="Aisy and Piyaa">
+                        <span class="polaroid-word">Nieces</span>
+                        <span class="polaroid-sub">AISY &amp; PIYAA</span>
+                    </div>
+
+                </div>
+
+                <!-- BARIS BAWAH: POLAROID 4 + NOTA TENGAH + POLAROID 5 -->
+                <div class="scrapbook-row-bottom">
+
+                    <!-- POLAROID 4: SUPPORT (FAMILY MOMENTS) -->
+                    <div class="fam-polaroid tilt-bottom-left"
+                         onclick="openFamModal(this)"
+                         data-word="Ibrahim's Family"
+                         data-title="Always Cheering Each Other On"
+                         data-desc="Through every milestone in my studies and life, my family has been my strongest support system. Their prayers, encouragement, and unconditional love keep me grounded and motivated every single day.">
+                        <div class="washi-tape brown-tape"></div>
+                        <img src="images/family4.png" alt="Family Support">
+                        <span class="polaroid-word">Family dad's side</span>
+                        <span class="polaroid-sub">IBRAHIM'S FAMILY</span>
+                    </div>
+
+                    <!-- KAD NOTA KECIL DI TENGAH (SCRAPBOOK NOTE) -->
+                    <div class="scrapbook-note-card">
+                        <span class="note-pin"></span>
+                        <h3>Little Joys of Our Family</h3>
+                        <p>Blessed with <strong>4 siblings</strong> and <strong>3 adorable little ones</strong> who fill every weekend with pure happiness and giggles:</p>
+                        <div class="niece-nephew-tags">
+                            <span class="kid-tag">🌸 Aisy</span>
+                            <span class="kid-tag">🎀 Piyaa</span>
+                            <span class="kid-tag">🍼 Baby Fayyadh</span>
+                        </div>
+                    </div>
+
+                    <!-- POLAROID 5: COMFORT (BABY FAYYADH / ALL 3 KIDS) -->
+                    <div class="fam-polaroid tilt-bottom-right"
+                         onclick="openFamModal(this)"
+                         data-word="My baby"
+                         data-title="Our Little Bundle of Joy: Baby Fayyadh"
+                         data-desc="Welcoming baby Fayyadh as the youngest addition alongside his two big sisters, Aisy and Piyaa, has brought so much warmth into our family. Watching all three of them grow up together is truly priceless.">
+                        <div class="washi-tape"></div>
+                        <img src="images/family5.png" alt="Baby Fayyadh" style="object-position: center 15%;">
+                        <span class="polaroid-word">My Baby</span>
+                        <span class="polaroid-sub">LITTLE FAYYADH</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- W3SCHOOLS HTML QUOTATION ELEMENT (<blockquote> & <cite>) -->
+            <div class="family-quote-box">
+                <blockquote>
+                    &ldquo;Family is not an important thing. It&rsquo;s everything — where life begins and love never ends.&rdquo;
+                </blockquote>
+                <cite>— Cherished Forever · Alyshha&rsquo;s Family</cite>
+            </div>
+
+            <!-- Anchor Link ke Atas -->
+            <div style="text-align: center;">
+                <a href="#top" class="back-to-top">↑ Back to Top</a>
+            </div>
+
+        </div>
+
+        <!-- POP-UP MODAL BILA KLIK POLAROID KELUARGA -->
+        <div id="famMemoryModal" class="fam-modal" hidden onclick="if(event.target===this) closeFamModal()">
+            <div class="fam-modal-box">
+                <button type="button" class="fam-modal-close" onclick="closeFamModal()">&times;</button>
+                <img id="famModalImg" src="" alt="Family Memory" class="fam-modal-img">
+                <h3 id="famModalWord" class="fam-modal-script"></h3>
+                <h4 id="famModalTitle" class="fam-modal-title"></h4>
+                <p id="famModalDesc" class="fam-modal-desc"></p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 25px 0;">
+        <p>&copy; 2026 PORTFOLIO ALISS ALISHA . All Rights Reserved.</p>
+        <p><small>Last Updated: October 2026</small></p>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script>
+        // 1. JAM & TARIKH
+        function kemaskiniMasa() {
+            const masaSekarang = new Date();
+            const pilihanTarikh = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' };
+            const tarikhFormat = masaSekarang.toLocaleDateString('en-US', pilihanTarikh);
+            const jamFormat = masaSekarang.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            document.getElementById('tarikh').innerText = tarikhFormat;
+            document.getElementById('jam').innerText = jamFormat;
+        }
+        kemaskiniMasa();
+        setInterval(kemaskiniMasa, 1000);
+
+
+        // 3. POP-UP POLAROID FAMILY
+        function openFamModal(card) {
+            const imgSrc = card.querySelector('img').src;
+            const word = card.getAttribute('data-word');
+            const title = card.getAttribute('data-title');
+            const desc = card.getAttribute('data-desc');
+
+            document.getElementById('famModalImg').src = imgSrc;
+            document.getElementById('famModalWord').innerText = word;
+            document.getElementById('famModalTitle').innerText = title;
+            document.getElementById('famModalDesc').innerText = desc;
+
+            document.getElementById('famMemoryModal').hidden = false;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeFamModal() {
+            document.getElementById('famMemoryModal').hidden = true;
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modal = document.getElementById('famMemoryModal');
+                if (!modal.hidden) {
+                    closeFamModal();
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Biodata</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%233e2723' stroke='%23f4c9d6' stroke-width='6'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='%23f4c9d6'>♥</text></svg>">
+    
+    <!-- External CSS Utama & CSS Khas Biodata -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/biodata.css">
+
+    <!-- Google Fonts: Great Vibes, Cinzel & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Animasi Header */
+        @keyframes headerSlide {
+            0% { opacity: 0; transform: translateX(-40px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+
+        .animated-header {
+            font-family: 'Great Vibes', cursive !important;
+            font-size: 38px !important;
+            font-weight: normal !important;
+            margin: 0 !important;
+            text-transform: none !important;
+            color: #3e2723 !important;
+            display: inline-block !important;
+            animation: headerSlide 1.5s ease-out forwards;
+        }
+
+        /* Sticky Social Bar Belah Kiri */
+        .icon-bar {
+            position: fixed;
+            top: 50%;
+            left: 0px;
+            transform: translateY(-50%);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .icon-bar a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 45px;
+            height: 45px;
+            text-align: center;
+            padding: 8px;
+            transition: all 0.3s ease;
+            color: white;
+            margin-bottom: 5px;
+            border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .icon-bar a.instagram { background: #E1306C; }
+        .icon-bar a.tiktok { background: #000000; }
+        .icon-bar a:hover { width: 55px; }
+        .icon-bar img { width: 24px; height: 24px; }
+
+      
+
+        /* =========================================================
+           AESTHETIC BIODATA CARD & TABLE
+           ========================================================= */
+        .biodata-wrapper {
+            background-color: #fcf8f6;
+            max-width: 880px;
+            margin: 20px auto 40px auto;
+            padding: 40px 45px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.12);
+            font-family: 'Montserrat', sans-serif;
+            color: #3e2723;
+        }
+
+        .bio-header-text { text-align: center; margin-bottom: 30px; }
+        .bio-subtitle {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #8d6e63;
+            margin-bottom: 5px;
+        }
+
+        .bio-main-title {
+            font-family: 'Cinzel', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #3e2723;
+            margin: 0;
+        }
+
+        .bio-intro-flex {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .bio-profile-img {
+            width: 350px;
+            height: 370px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 14px;
+            box-shadow: 0 6px 15px rgba(62, 39, 35, 0.15);
+            border: 3px solid #f4c9d6;
+        }
+
+        .bio-intro-details { flex: 1; min-width: 250px; }
+        .bio-intro-details h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #3e2723;
+            margin: 0 0 10px 0;
+        }
+
+        .bio-intro-details p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            color: #5d4037;
+            line-height: 1.6;
+            margin: 0 0 14px 0;
+        }
+
+        .student-badge {
+            display: inline-block;
+            background-color: #f4c9d6;
+            color: #3e2723;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .soft-divider { border: 0; height: 1px; background-color: #ebd9d5; margin: 25px 0; }
+        .section-heading { font-size: 18px; font-weight: 700; color: #3e2723; margin-bottom: 15px; }
+
+        /* Jadual Aesthetic Tanpa Garis Petak Keras */
+        .aesthetic-table-box {
+            border: 1px solid #d7ccc8;
+            border-radius: 14px;
+            overflow: hidden;
+            background-color: #fcf8f6;
+        }
+
+        table.aesthetic-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 6px;
+            padding: 0 0 8px 0;
+        }
+
+        table.aesthetic-table th {
+            background-color: #f4c9d6;
+            color: #3e2723;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 15px;
+            text-align: center;
+        }
+
+        table.aesthetic-table td.label-col {
+            background-color: #f4c9d6;
+            color: #3e2723;
+            font-weight: 600;
+            font-size: 13px;
+            width: 34%;
+            padding: 13px 18px;
+        }
+
+        table.aesthetic-table td.value-col {
+            background-color: #fcf8f6;
+            color: #3e2723;
+            font-size: 13.5px;
+            padding: 13px 20px;
+        }
+
+        /* Gaya Senarai Hobi & Bahasa */
+        .lists-grid {
+            display: flex;
+            gap: 30px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+        .list-card {
+            flex: 1;
+            min-width: 250px;
+            background-color: #fdf6f8;
+            border: 1px solid #f4c9d6;
+            border-radius: 12px;
+            padding: 18px 22px;
+        }
+
+        .list-card h4 { margin: 0 0 10px 0; font-size: 15px; color: #3e2723; }
+        ol.custom-ol { padding-left: 20px; margin: 0; font-size: 13.5px; line-height: 1.8; }
+
+        /* Aesthetic Back to Top Button (Tanpa Underline) */
+        .back-to-top {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 10px 26px;
+            background-color: #f4c9d6;
+            color: #3e2723;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none !important;
+            border-radius: 30px;
+            border: 1.5px solid #e8b4c4;
+            box-shadow: 0 4px 12px rgba(62, 39, 35, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background-color: #3e2723;
+            color: #fcf8f6;
+            transform: translateY(-3px);
+        }
+
+        /* =====================================
+           EDITORIAL MINIMALIST HOBBY DESIGN
+        ===================================== */
+        .hobby-card { background-color: #fcf8f6; flex: 1.5; }
+        .hobby-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .hobby-header h4 { font-family: 'Montserrat', sans-serif; font-size: 15px; color: #3e2723; margin: 0; }
+        .hobby-header span { font-size: 9px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+        .hobby-subtitle { font-size: 11px; color: #8d6e63; margin: 10px 0 18px; }
+
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .hobby-grid li {
+            background-color: #fcf8f6;
+            border: 1px solid #f4c9d6;
+            border-radius: 10px;
+            padding: 11px;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .hobby-grid li:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 25px rgba(62,39,35,0.16);
+            border-color: #3e2723;
+        }
+
+        .hobby-photo {
+            width: 100%;
+            height: 125px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border-radius: 7px;
+            margin-bottom: 12px;
+            transition: transform 0.4s ease;
+        }
+
+        .hobby-grid li:hover .hobby-photo { transform: scale(1.04); }
+        .hobby-category { display: block; font-size: 9px; font-weight: 700; letter-spacing: 1.3px; color: #8d6e63; margin-bottom: 7px; }
+        .hobby-grid h5 { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; color: #3e2723; line-height: 1.5; margin: 0 0 6px; }
+        .hobby-grid li p { font-family: 'Montserrat', sans-serif; font-size: 10px; line-height: 1.7; color: #5d4037; margin: 0; }
+        .hobby-footer { text-align: right; font-family: Georgia, serif; font-style: italic; font-size: 11px; color: #8d6e63; margin: 17px 0 0; }
+
+        .lists-grid > .list-card:not(.hobby-card) { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+        .lists-grid > .list-card:not(.hobby-card):hover { transform: translateY(-6px); box-shadow: 0 12px 22px rgba(62,39,35,0.12); }
+
+        @media screen and (max-width: 600px) {
+            .lists-grid { flex-direction: column; }
+            .hobby-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .hobby-photo { height: 110px; }
+        }
+
+        /* ==========================================
+           MUSIC PLAYER - VINTAGE BROWN
+        ========================================== */
+        .music-hobby { cursor: pointer; }
+        .music-hobby:focus-visible { outline: 2px solid #3e2723; outline-offset: 3px; }
+        .view-gallery { display: inline-block; margin-top: 10px; color: #8d6e63; font-size: 9px; font-weight: 700; letter-spacing: 0.7px; }
+
+        .hobby-modal[hidden] { display: none !important; }
+        .hobby-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: rgba(35, 22, 18, 0.85);
+        }
+
+        .music-player-modal {
+            position: relative;
+            width: 100%;
+            max-width: 760px;
+            background: #241a16;
+            color: #fcf8f6;
+            border: 1px solid #8d6e63;
+            border-radius: 18px;
+            padding: 35px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            animation: musicAppear 0.35s ease;
+        }
+
+        @keyframes musicAppear {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .music-close {
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            width: 35px;
+            height: 35px;
+            border: 1px solid #8d6e63;
+            border-radius: 50%;
+            background: transparent;
+            color: #fcf8f6;
+            font-size: 23px;
+            cursor: pointer;
+        }
+
+        .music-close:hover { background: #f4c9d6; color: #3e2723; }
+        .music-player-layout { display: flex; align-items: center; gap: 28px; }
+        .music-album { width: 48%; flex-shrink: 0; }
+        .music-album-cover { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; box-shadow: 0 8px 25px rgba(0,0,0,0.35); }
+        .music-information { flex: 1; min-width: 0; }
+        .music-label { color: #f4c9d6; font-size: 9px; font-weight: bold; letter-spacing: 2px; }
+        .music-information h2 { font-family: 'Cinzel', serif; font-size: 22px; color: #fcf8f6; margin: 12px 0 5px; }
+        .music-artist { color: #c5aaa0; font-size: 13px; margin-bottom: 25px; }
+
+        .music-progress { width: 100%; accent-color: #f4c9d6; cursor: pointer; }
+        #musicProgress { width: 100%; accent-color: #f4c9d6; cursor: pointer; }
+        .music-time { display: flex; justify-content: space-between; font-size: 10px; color: #c5aaa0; }
+        .music-controls { display: flex; justify-content: center; margin: 20px 0; }
+
+        .music-play-button {
+            width: 55px;
+            height: 55px;
+            border: none;
+            border-radius: 50%;
+            background: #f4c9d6;
+            color: #3e2723;
+            font-size: 21px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .music-play-button:hover { transform: scale(1.1); }
+        .music-note { text-align: center; color: #c5aaa0; font-family: Georgia, serif; font-style: italic; font-size: 11px; }
+        .music-volume { display: flex; align-items: center; gap: 12px; margin-top: 22px; }
+        .music-volume span { font-size: 9px; letter-spacing: 1px; color: #c5aaa0; }
+        .music-volume input { flex: 1; accent-color: #f4c9d6; cursor: pointer; }
+
+        @media screen and (max-width: 600px) {
+            .music-player-modal { padding: 30px 18px; }
+            .music-player-layout { flex-direction: column; gap: 20px; }
+            .music-album { width: 75%; }
+            .music-information { width: 100%; }
+        }
+        /* ==========================================
+           CAFE GALLERY POPUP MODAL (W3Schools Style)
+           ========================================== */
+        .cafe-hobby { cursor: pointer; }
+        .cafe-hobby:focus-visible { outline: 2px solid #3e2723; outline-offset: 3px; }
+
+        .cafe-modal-box {
+            position: relative;
+            width: 100%;
+            max-width: 780px;
+            max-height: 85vh;
+            overflow-y: auto;
+            background: #fcf8f6;
+            color: #3e2723;
+            border: 2px solid #f4c9d6;
+            border-radius: 18px;
+            padding: 32px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            animation: musicAppear 0.35s ease;
+        }
+
+        .cafe-close {
+            position: absolute;
+            top: 15px;
+            right: 18px;
+            width: 35px;
+            height: 35px;
+            border: 1.5px solid #3e2723;
+            border-radius: 50%;
+            background: #f4c9d6;
+            color: #3e2723;
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cafe-close:hover {
+            background: #3e2723;
+            color: #fcf8f6;
+        }
+
+        .cafe-modal-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .cafe-modal-header span {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #8d6e63;
+            text-transform: uppercase;
+        }
+
+        .cafe-modal-header h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 26px;
+            color: #3e2723;
+            margin: 6px 0 4px 0;
+        }
+
+        .cafe-modal-header p {
+            font-size: 12px;
+            color: #5d4037;
+            margin: 0;
+        }
+
+       /* =========================================================
+           SUSUNAN GAYA PINTEREST MASONRY (TANPA CROP GAMBAR)
+           ========================================================= */
+        .cafe-scrapbook-grid {
+            column-count: 3;        /* 3 lajur ala Pinterest supaya nampak penuh & aesthetic */
+            column-gap: 16px;
+        }
+
+        .cafe-snap {
+            break-inside: avoid;    /* Elak kad terbelah dua antara lajur */
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 16px;
+            background: #fdf6f8;
+            border: 1px solid #f4c9d6;
+            border-radius: 14px;
+            padding: 10px;
+            box-sizing: border-box;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cafe-snap:hover {
+            transform: translateY(-4px);
+            border-color: #3e2723;
+            box-shadow: 0 10px 20px rgba(62, 39, 35, 0.12);
+        }
+
+        .cafe-snap img {
+            width: 100%;
+            height: auto;           /* <-- IKUT SAIZ ASAL GAMBAR (TIDAK TERPOTONG) */
+            border-radius: 10px;
+            display: block;
+        }
+
+        .cafe-snap p {
+            margin: 10px 0 2px 0;
+            font-size: 12px;
+            font-weight: 700;
+            color: #3e2723;
+            text-align: center;
+        }
+
+        .cafe-snap small {
+            display: block;
+            text-align: center;
+            font-size: 10.5px;
+            color: #8d6e63;
+        }
+
+        /* Responsif untuk Tablet & Telefon */
+        @media screen and (max-width: 768px) {
+            .cafe-scrapbook-grid {
+                column-count: 2;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .cafe-scrapbook-grid {
+                column-count: 1;
+            }
+        }
+
+        /* =========================================================
+           AESTHETIC CONTACT CARD (SEBELAH KANAN HOBBIES)
+           ========================================================= */
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 14px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background-color: #fcf8f6;
+            border: 1px solid #f4c9d6;
+            border-radius: 10px;
+            padding: 12px 14px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            border-color: #3e2723;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(62, 39, 35, 0.08);
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: #3e2723;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .contact-label {
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #8d6e63;
+            margin-bottom: 3px;
+        }
+
+        .contact-value {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #3e2723;
+            word-break: break-all;
+        }
+
+        .copy-email-btn {
+            background-color: #f4c9d6;
+            color: #3e2723;
+            border: none;
+            border-radius: 20px;
+            padding: 6px 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: 0.3s;
+        }
+
+        .copy-email-btn:hover {
+            background-color: #3e2723;
+            color: #fcf8f6;
+        }
+
+        .contact-note {
+            margin-top: 16px;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 11px;
+            color: #8d6e63;
+            text-align: center;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Sticky Social Bar -->
+    <div class="icon-bar">
+        <a href="https://www.instagram.com/_.alyshha" target="_blank" class="instagram" title="Follow Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@_alyshae" target="_blank" class="tiktok" title="Follow TikTok">
+            <img src="images/logo-tiktok.png" alt="TikTok">
+        </a>
+    </div>
+
+    <!-- Header & Navigation Bar -->
+    <header style="display: flex; justify-content: space-between; align-items: center;">
+        <h1 class="animated-header"><marquee> alyshha's space</marquee></h1>
+
+        <!-- Paparan Tarikh & Jam Aesthetic -->
+        <div class="aesthetic-clock-box">
+            <span id="tarikh" class="clock-date"></span>
+            <div class="clock-time-row">
+                <span class="clock-icon-circle">🕒</span>
+                <span id="jam"></span>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="biodata.html" class="active">Biodata</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Layout -->
+    <main>
+
+        <!-- Kad Utama Biodata Aesthetic -->
+        <div class="biodata-wrapper">
+            
+            <!-- Tajuk Atas -->
+            <div class="bio-header-text">
+                <p class="bio-subtitle">GET TO KNOW ME</p>
+                <h2 class="bio-main-title">About Me</h2>
+            </div>
+
+            <!-- Gambar Profil & Intro -->
+            <div class="bio-intro-flex">
+                <div>
+                    <img src="images/profilebiodata.png" usemap="#profilemap" alt="Alyshha Profile" class="bio-profile-img">
+                    <map name="profilemap">
+                        <area shape="rect" coords="0,0,350,370" alt="Instagram" href="https://www.instagram.com/_.alyshha" target="_blank">
+                    </map>
+                </div>
+
+                <div class="bio-intro-details">
+                    <h3>Hi guys, I'm Alyshha!</h3>
+                    <p>A little introduction about myself ♡</p> 
+                    <p>A glimpse into my academic journey and personal interests.</p>
+                    <span class="student-badge">IMD318 STUDENT</span>
+                </div>
+            </div>
+
+            <hr class="soft-divider">
+
+            <!-- Bahagian 1: Personal Biodata Table -->
+            <h3 class="section-heading">1. Personal Biodata</h3>
+            <div class="aesthetic-table-box">
+                <table class="aesthetic-table">
+                    <thead>
+                        <tr>
+                            <th colspan="2">PERSONAL INFORMATION</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="label-col">Full Name</td>
+                            <td class="value-col">Nur Aliss Alisha binti Zawawi</td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Institution</td>
+                            <td class="value-col"><abbr title="Universiti Teknologi MARA">Universiti Teknologi MARA (UiTM)</abbr></td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Student ID</td>
+                            <td class="value-col">2024434644</td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Date of Birth</td>
+                            <td class="value-col">25<sup>th</sup> August 2006</td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Place of Birth</td>
+                            <td class="value-col">Hospital Raja Perempuan Zainab II Kota Bharu Kelantan</td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Program / Faculty</td>
+                            <td class="value-col">IMD318 - Introduction to Web Content Management &amp; Design</td>
+                        </tr>
+                        <tr>
+                            <td class="label-col">Siblings</td>
+                            <td class="value-col">4 siblings (I'm the third one)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- HOBBIES AND LANGUAGES SECTION -->
+            <div class="lists-grid">
+
+                <!-- HOBBIES CARD -->
+                <div class="list-card hobby-card">
+                    <div class="hobby-header">
+                        <h4>2. Personal Hobbies &amp; Interests</h4>
+                        <span>MY INTERESTS</span>
+                    </div>
+
+                    <p class="hobby-subtitle">A collection of things I enjoy.</p>
+
+                    <ul class="hobby-grid">
+                        <!-- HOBBY 1 : MUSIC PLAYER -->
+                        <li class="music-hobby"
+                            onclick="openMusicPlayer()"
+                            role="button"
+                            tabindex="0"
+                            onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); openMusicPlayer(); }">
+
+                            <img src="images/raimlaode.png" alt="My favourite music album" class="hobby-photo">
+                            <span class="hobby-category">01 / MUSIC</span>
+                            <h5>Listening to Music</h5>
+                            <p>Enjoying different music genres during my leisure time.</p>
+                            <span class="view-gallery">LISTEN TO MY FAVOURITE SONG →</span>
+                        </li>
+
+                        <!-- HOBBY 2 : CAFE HOPPING (CLICKABLE) -->
+                        <li class="cafe-hobby"
+                            onclick="openCafeGallery()"
+                            role="button"
+                            tabindex="0"
+                            onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); openCafeGallery(); }">
+                            <img src="images/profilecafe.png" alt="Aesthetic cafe" class="hobby-photo">
+                            <span class="hobby-category">02 / LIFESTYLE</span>
+                            <h5>Café Hopping</h5>
+                            <p>Exploring aesthetic cafés and discovering unique places.</p>
+                            <span class="view-gallery">VIEW CAFÉ SNAPSHOTS →</span>
+                        </li>
+
+                        <!-- HOBBY 3 : SPORTS ACTIVITIES (CLICKABLE) -->
+<li class="cafe-hobby"
+    onclick="openSportsGallery()"
+    role="button"
+    tabindex="0"
+    onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); openSportsGallery(); }">
+
+    <img src="images/hobby-sports.png" alt="Sports activities" class="hobby-photo">
+
+    <span class="hobby-category">03 / SPORTS</span>
+
+    <h5>Sports Activities</h5>
+
+    <p>
+        Keeping myself active through recreational sports and games.
+    </p>
+
+    <span class="view-gallery">
+        VIEW SPORTS SNAPSHOTS →
+    </span>
+</li>
+
+<!-- HOBBY 4 : PHOTOGRAPHY (CLICKABLE) -->
+<li class="cafe-hobby"
+    onclick="openPhotoGallery()"
+    role="button"
+    tabindex="0"
+    onkeydown="if(event.key==='Enter' || event.key===' ') { event.preventDefault(); openPhotoGallery(); }">
+
+    <!-- Tukar nama fail gambar ini ikut gambar utama Photography dalam folder images/ anda -->
+    <img src="images/hobby-photography.png" alt="Photography camera" class="hobby-photo">
+
+    <span class="hobby-category">04 / CREATIVITY</span>
+
+    <h5>Photography</h5>
+
+    <p>
+        Capturing beautiful moments, memories and scenery.
+    </p>
+
+    <span class="view-gallery">
+        VIEW PHOTOGRAPHY ARCHIVE →
+    </span>
+</li>
+                    </ul>
+
+                    <p class="hobby-footer">Little things that make me, me.</p>
+                </div>
+
+                <!-- CONTACT INFORMATION CARD (FOKUS EMAIL SAHAJA) -->
+<div class="list-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+    <div>
+        <div class="hobby-header">
+            <h4>3. Contact &amp; Languages</h4>
+            <span>GET IN TOUCH</span>
+        </div>
+
+        <p class="hobby-subtitle">
+            Have a question or just want to say hi? Drop me an email!
+        </p>
+
+        <div class="contact-list">
+            <!-- DIRECT EMAIL + COPY BUTTON -->
+            <div class="contact-item">
+                <a href="mailto:alyshha25@gmail.com?subject=Hello%20Alyshha!" class="contact-link" title="Click to email Alyshha">
+                    <span class="contact-label">✉ Official Email</span>
+                    <span class="contact-value">alyshha25@gmail.com</span>
+                </a>
+                <button type="button" class="copy-email-btn" onclick="salinEmel(this)">COPY</button>
+            </div>
+
+            <!-- BUTANG DIRECT SEND EMAIL -->
+            <a href="mailto:alyshha25@gmail.com?subject=Hello%20Alyshha!" 
+               style="display: block; text-align: center; background-color: #f4c9d6; color: #3e2723; text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 11px 16px; border-radius: 10px; border: 1px solid #e8b4c4; transition: 0.3s;"
+               onmouseover="this.style.backgroundColor='#3e2723'; this.style.color='#fcf8f6';"
+               onmouseout="this.style.backgroundColor='#f4c9d6'; this.style.color='#3e2723';">
+                Send Direct Email →
+            </a>
+
+            <!-- LANGUAGES SPOKEN -->
+            <div class="contact-item" style="margin-top: 6px;">
+                <div class="contact-link">
+                    <span class="contact-label">💬 Languages Spoken</span>
+                    <span class="contact-value">1. Bahasa Melayu (Native)<br>2. English (Fluent)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                    <p class="contact-note">
+                        Always open for friendly hellos &amp; collaborations ♡
+                    </p>
+                    <p class="contact-note">
+        Feel free to connect via my socials on the left bar too ♡
+    </p>
+                </div>
+
+            </div>
+
+            <!-- MUSIC PLAYER POPUP -->
+            <div id="musicModal" class="hobby-modal" hidden>
+                <div class="music-player-modal">
+                    <!-- CLOSE BUTTON -->
+                    <button type="button" class="music-close" onclick="closeMusicPlayer()">&times;</button>
+
+                    <div class="music-player-layout">
+                        <!-- ALBUM COVER -->
+                        <div class="music-album">
+                            <img src="images/raimlaode.png" alt="My favourite music album" class="music-album-cover">
+                        </div>
+
+                        <!-- SONG DETAILS -->
+                        <div class="music-information">
+                            <span class="music-label">MY FAVOURITE SONG</span>
+                            <h2>Dunia Yang Nanti</h2>
+                            <p class="music-artist">Raim Laode</p>
+
+                            <!-- AUDIO -->
+                            <audio id="musicAudio" preload="metadata">
+                                <source src="audio/my-favourite-song.mp3" type="audio/mpeg">
+                                Your browser does not support audio.
+                            </audio>
+
+                            <!-- PROGRESS BAR -->
+                            <div class="music-progress-area">
+                                <input type="range" id="musicProgress" min="0" max="100" value="0" step="0.1">
+                                <div class="music-time">
+                                    <span id="currentTime">0:00</span>
+                                    <span id="duration">0:00</span>
+                                </div>
+                            </div>
+
+                            <!-- PLAY BUTTON -->
+                            <div class="music-controls">
+                                <button type="button" id="musicPlayButton" class="music-play-button" onclick="toggleMusicPlayback()">
+                                    <span id="musicPlayIcon">▶</span>
+                                </button>
+                            </div>
+
+                            <p class="music-note">A little music, a little peace. ♡</p>
+
+                            <!-- VOLUME -->
+                            <div class="music-volume">
+                                <span>VOLUME</span>
+                                <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.7">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- CAFE GALLERY POPUP -->
+            <div id="cafeModal" class="hobby-modal" hidden>
+                <div class="cafe-modal-box">
+                    <button type="button" class="cafe-close" onclick="closeCafeGallery()">&times;</button>
+
+                    <div class="cafe-modal-header">
+                        <span>02 / LIFESTYLE SCRAPBOOK</span>
+                        <h2>My Café Hopping Diary</h2>
+                        <p>Cozy corners, iced lattes, and aesthetic spots I've visited ♡</p>
+                    </div>
+
+                    <!-- Grid 4 Gambar Kafe (Boleh tambah lagi kalau nak) -->
+                    <div class="cafe-scrapbook-grid">
+                        <div class="cafe-snap">
+                            <img src="images/cafe1.png" alt="Cafe 1">
+                            <p>Leen Cafe</p>
+                            <small>Kota Laksamana, Melaka</small>
+                        </div>
+
+                        <div class="cafe-snap">
+                            <img src="images/cafe2.png" alt="Cafe 2">
+                            <p>Secangkir Teko</p>
+                            <small>Jalan Sultan Segamat</small>
+                        </div>
+
+                        <div class="cafe-snap">
+                            <img src="images/cafe3.png" alt="Cafe 3">
+                            <p>Ban Heley Cafe</p>
+                            <small>Jalan Parameswara, Melaka</small>
+                        </div>
+
+                        <div class="cafe-snap">
+                            <img src="images/cafe4.png" alt="Cafe 4">
+                            <p>PastiLicious</p>
+                            <small>Jalan Tokong, Melaka</small>
+                        </div>
+
+                         <div class="cafe-snap">
+                            <img src="images/cafe5.png" alt="Cafe 4">
+                            <p>Baked Cafe</p>
+                            <small>Jonker Walk, Melaka</small>
+                        </div>
+
+                        <div class="cafe-snap">
+                            <img src="images/cafe6.png" alt="Cafe 4">
+                            <p>Grounded 22</p>
+                            <small>Kota Laksamana, Melaka</small>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+<!-- SPORTS GALLERY POPUP -->
+<div id="sportsModal" class="hobby-modal" hidden>
+    <div class="cafe-modal-box">
+        <button type="button" class="cafe-close" onclick="closeSportsGallery()">&times;</button>
+
+        <div class="cafe-modal-header">
+            <span>03 / ACTIVE LIFESTYLE</span>
+            <h2>My Sports Activities</h2>
+            <p>Staying active, energized, and having fun on the court ♡</p>
+        </div>
+
+        <!-- GUNA CSS GRID SUPAYA TERUS KIRI & KANAN -->
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; align-items: start;">
+            <div class="cafe-snap" style="margin-bottom: 0;">
+                <img src="images/hobby-sports.png" alt="Sports 1">
+                <p>Court Sessions</p>
+                <small>Playing with my friends</small>
+            </div>
+
+            <div class="cafe-snap" style="margin-bottom: 0;">
+                <img src="images/sports2.png" alt="Sports 2">
+                <p>Active Days</p>
+                <small>Recreational games &amp; fitness</small>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- PHOTOGRAPHY GALLERY POPUP (PINTEREST STYLE + VIDEO) -->
+<div id="photoModal" class="hobby-modal" hidden>
+    <div class="cafe-modal-box">
+        <button type="button" class="cafe-close" onclick="closePhotoGallery()">&times;</button>
+
+        <div class="cafe-modal-header">
+            <span>04 / VISUAL DIARY</span>
+            <h2>My Photography &amp; Clips</h2>
+            <p>Aesthetic skies, golden hours, and little moments through my lens ♡</p>
+        </div>
+
+        <!-- Susunan Pinterest Masonry (Gambar + 1 Video) -->
+        <div class="cafe-scrapbook-grid">
+            
+            <!-- ITEM 1: GAMBAR -->
+            <div class="cafe-snap">
+                <img src="images/photo1.png" alt="Photography 1">
+                <p>Golden Hour in Segamat</p>
+                <small>Chasing warm sunset skies</small>
+            </div>
+
+            <!-- ITEM 2: VIDEO (HTML5 Video W3Schools Standard) -->
+            <div class="cafe-snap">
+                <video controls muted loop playsinline style="width: 100%; height: auto; border-radius: 10px; display: block;">
+                    <source src="video/myclip.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Independence Day</p>
+                <small>Pantai Klebang </small>
+            </div>
+
+            <!-- ITEM 3: GAMBAR -->
+            <div class="cafe-snap">
+                <img src="images/photo2.png" alt="Photography 2">
+                <p>Air Terjun Takah Pengkoi</p>
+                <small>Peaceful view &amp; soft breeze</small>
+            </div>
+
+            <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo3.png" alt="Photography 3">
+                <p>Random Snapshots</p>
+                <small>Memories worth keeping</small>
+            </div>
+
+             <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo4.png" alt="Photography 3">
+                <p>Random Snapshots</p>
+                <small>Memories worth keeping</small>
+            </div>
+
+             <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo5.png" alt="Photography 3">
+                <p>Nature View</p>
+                <small>Memories worth keeping</small>
+            </div>
+
+            <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo6.png" alt="Photography 3">
+                <p>I love Lilies</p>
+                <small>got for my birthday gift</small>
+            </div>
+
+            <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo7.png" alt="Photography 3">
+                <p>Late Night Drive</p>
+                <small>Peaceful and Healing Vibe</small>
+            </div>
+
+            <!-- ITEM 4: GAMBAR (Boleh buang blok ini kalau guna 2 gambar + 1 video sahaja) -->
+            <div class="cafe-snap">
+                <img src="images/photo8.png" alt="Photography 3">
+                <p>Sunset snapshots</p>
+                <small>Fav scenery</small>
+            </div>
+
+             <!-- ITEM 2: VIDEO (HTML5 Video W3Schools Standard) -->
+            <div class="cafe-snap">
+                <video controls muted loop playsinline style="width: 100%; height: auto; border-radius: 10px; display: block;">
+                    <source src="video/myclip2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Things Makes Me Happy</p>
+                <small>I love Creating Moments With People I love </small>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+            <!-- Anchor Link ke Atas -->
+            <div style="text-align: center;">
+                <a href="#top" class="back-to-top">↑ Back to Top</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 25px 0;">
+        <p>&copy; 2026 PORTFOLIO ALISS ALISHA . All Rights Reserved.</p>
+        <p><small>Last Updated: October 2026</small></p>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script>
+        // 1. JAM & TARIKH
+        function kemaskiniMasa() {
+            const masaSekarang = new Date();
+            const pilihanTarikh = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' };
+            const tarikhFormat = masaSekarang.toLocaleDateString('en-US', pilihanTarikh);
+            const jamFormat = masaSekarang.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            document.getElementById('tarikh').innerText = tarikhFormat;
+            document.getElementById('jam').innerText = jamFormat;
+        }
+        kemaskiniMasa();
+        setInterval(kemaskiniMasa, 1000);
+
+
+        // ==========================================
+        // 3. MUSIC PLAYER JAVASCRIPT (DI LUAR FUNGSI SEARCH)
+        // ==========================================
+        const musicAudio = document.getElementById("musicAudio");
+        const musicProgress = document.getElementById("musicProgress");
+        const musicVolume = document.getElementById("musicVolume");
+        const musicPlayIcon = document.getElementById("musicPlayIcon");
+
+        // OPEN MUSIC PLAYER & AUTO PLAY
+        async function openMusicPlayer() {
+            document.getElementById("musicModal").hidden = false;
+            document.body.style.overflow = "hidden";
+            try {
+                await musicAudio.play();
+            } catch (error) {
+                console.log("Sila tekan butang Play jika audio tidak automatik.");
+            }
+        }
+
+        // CLOSE MUSIC PLAYER
+        function closeMusicPlayer() {
+            musicAudio.pause();
+            document.getElementById("musicModal").hidden = true;
+            document.body.style.overflow = "";
+        }
+
+        // PLAY / PAUSE
+        async function toggleMusicPlayback() {
+            if (musicAudio.paused) {
+                try {
+                    await musicAudio.play();
+                } catch (error) {
+                    alert("Audio cannot be played. Pastikan fail 'audio/my-favourite-song.mp3' wujud dalam folder audio.");
+                }
+            } else {
+                musicAudio.pause();
+            }
+        }
+
+        musicAudio.addEventListener("play", function() {
+            musicPlayIcon.textContent = "Ⅱ";
+        });
+
+        musicAudio.addEventListener("pause", function() {
+            musicPlayIcon.textContent = "▶";
+        });
+
+        function formatMusicTime(seconds) {
+            if (!Number.isFinite(seconds)) return "0:00";
+            const minutes = Math.floor(seconds / 60);
+            const remaining = Math.floor(seconds % 60);
+            return minutes + ":" + String(remaining).padStart(2, "0");
+        }
+
+        musicAudio.addEventListener("loadedmetadata", function() {
+            document.getElementById("duration").textContent = formatMusicTime(musicAudio.duration);
+        });
+
+        musicAudio.addEventListener("timeupdate", function() {
+            if (!Number.isFinite(musicAudio.duration)) return;
+            musicProgress.value = (musicAudio.currentTime / musicAudio.duration) * 100;
+            document.getElementById("currentTime").textContent = formatMusicTime(musicAudio.currentTime);
+        });
+
+        musicProgress.addEventListener("input", function() {
+            if (!Number.isFinite(musicAudio.duration)) return;
+            musicAudio.currentTime = (musicProgress.value / 100) * musicAudio.duration;
+        });
+
+        musicAudio.volume = 0.7;
+        musicVolume.addEventListener("input", function() {
+            musicAudio.volume = Number(musicVolume.value);
+        });
+
+        musicAudio.addEventListener("ended", function() {
+            musicPlayIcon.textContent = "▶";
+            musicProgress.value = 0;
+            document.getElementById("currentTime").textContent = "0:00";
+        });
+
+        document.getElementById("musicModal").addEventListener("click", function(event) {
+            if (event.target === this) {
+                closeMusicPlayer();
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                const modal = document.getElementById("musicModal");
+                if (!modal.hidden) {
+                    closeMusicPlayer();
+                }
+            }
+        });
+        // ==========================================
+        // 4. CAFE GALLERY POPUP JAVASCRIPT
+        // ==========================================
+        function openCafeGallery() {
+            document.getElementById("cafeModal").hidden = false;
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeCafeGallery() {
+            document.getElementById("cafeModal").hidden = true;
+            document.body.style.overflow = "";
+        }
+
+        // Klik luar kotak untuk tutup
+        document.getElementById("cafeModal").addEventListener("click", function(event) {
+            if (event.target === this) {
+                closeCafeGallery();
+            }
+        });
+
+        // Tekan butang ESC pada keyboard untuk tutup
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                const cafeModal = document.getElementById("cafeModal");
+                if (!cafeModal.hidden) {
+                    closeCafeGallery();
+                }
+            }
+        });
+        // ==========================================
+// 5. SPORTS GALLERY POPUP JAVASCRIPT
+// ==========================================
+function openSportsGallery() {
+    document.getElementById("sportsModal").hidden = false;
+    document.body.style.overflow = "hidden";
+}
+
+function closeSportsGallery() {
+    document.getElementById("sportsModal").hidden = true;
+    document.body.style.overflow = "";
+}
+
+document.getElementById("sportsModal").addEventListener("click", function(event) {
+    if (event.target === this) {
+        closeSportsGallery();
+    }
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        const sportsModal = document.getElementById("sportsModal");
+        if (!sportsModal.hidden) {
+            closeSportsGallery();
+        }
+    }
+});
+// ==========================================
+// 6. PHOTOGRAPHY GALLERY POPUP JAVASCRIPT
+// ==========================================
+function openPhotoGallery() {
+    document.getElementById("photoModal").hidden = false;
+    document.body.style.overflow = "hidden";
+}
+
+function closePhotoGallery() {
+    const photoModal = document.getElementById("photoModal");
+    // Hentikan semua video dalam modal bila ditutup
+    const videos = photoModal.querySelectorAll("video");
+    videos.forEach(function(vid) {
+        vid.pause();
+    });
+    photoModal.hidden = true;
+    document.body.style.overflow = "";
+}
+
+document.getElementById("photoModal").addEventListener("click", function(event) {
+    if (event.target === this) {
+        closePhotoGallery();
+    }
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        const photoModal = document.getElementById("photoModal");
+        if (!photoModal.hidden) {
+            closePhotoGallery();
+        }
+    }
+});
+
+// ==========================================
+        // 7. COPY EMAIL TO CLIPBOARD
+        // ==========================================
+        function salinEmel(button) {
+            navigator.clipboard.writeText("alyshha25@gmail.com");
+            button.textContent = "COPIED! ♡";
+            button.style.backgroundColor = "#3e2723";
+            button.style.color = "#fcf8f6";
+
+            setTimeout(function() {
+                button.textContent = "COPY";
+                button.style.backgroundColor = "#f4c9d6";
+                button.style.color = "#3e2723";
+            }, 2000);
+        }
+    </script>
+
+</body>
+</html>

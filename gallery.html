@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Gallery</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%233e2723' stroke='%23f4c9d6' stroke-width='6'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='%23f4c9d6'>♥</text></svg>">
+
+    <!-- External CSS Utama & CSS Khas Gallery -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+
+    <!-- Google Fonts: Great Vibes (Header), Caveat, Cinzel & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+
+    <!-- Sticky Social Bar (Belah Kiri) -->
+    <div class="icon-bar">
+        <a href="https://www.instagram.com/_.alyshha" target="_blank" class="instagram" title="Follow Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@_alyshae" target="_blank" class="tiktok" title="Follow TikTok">
+            <img src="images/logo-tiktok.png" alt="TikTok">
+        </a>
+    </div>
+
+     <!-- Header & Navigation Bar (KEKAL SEBIJI ASAL TANPA UBAH FONT/NAV) -->
+    <header style="display: flex; justify-content: space-between; align-items: center;">
+        
+<!-- Tajuk Utama Beranimasi (W3Schools Style) -->
+<h1 style="font-family: 'Great Vibes', cursive; font-size: 38px; font-weight: normal; margin: 0; text-transform: none; color: #3e2723; animation: slideIn 1.5s ease-out;">
+    <marquee> alyshha's space</marquee>
+</h1>
+
+        <!-- Paparan Tarikh & Jam Aesthetic -->
+        <div class="aesthetic-clock-box">
+            <span id="tarikh" class="clock-date"></span>
+            <div class="clock-time-row">
+                <span class="clock-icon-circle">🕒</span>
+                <span id="jam"></span>
+            </div>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+
+        <!-- Kad Utama Gallery -->
+        <div class="gallery-wrapper">
+
+            <!-- Tajuk Atas -->
+            <div class="gal-header-text">
+                <p class="gal-subtitle">CAPTURED MOMENTS &amp; CLIPS</p>
+                <h2 class="gal-main-title">My Memory Dump</h2>
+                <p class="gal-tagline">Little snapshots and video clips of my favorite days. (Hover to lift, click to view larger)</p>
+            </div>
+
+            <!-- Butang Filter -->
+            <div class="gal-filter-bar">
+                <button type="button" class="filter-btn active-filter" onclick="filterGallery('all', this)">All Memories</button>
+                <button type="button" class="filter-btn" onclick="filterGallery('photo', this)">📷 Photos</button>
+                <button type="button" class="filter-btn" onclick="filterGallery('video', this)">🎬 Videos</button>
+            </div>
+
+            <!-- PAPAN POLAROID BERTERABUR (GAMBAR & VIDEO) -->
+            <div class="dump-board">
+
+                <!-- 1. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <div class="dump-tape"></div>
+                    <img src="images/gal1.png" alt="Memory 1">
+                    <span class="dump-caption">My Fav People ✨</span>
+                    <span class="dump-date">BESTIES</span>
+                </div>
+
+                <!-- 2. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <span class="dump-sticker">🎀</span>
+                    <img src="images/gal2.png" alt="Memory 2">
+                    <span class="dump-caption">w/ my girl classmates</span>
+                    <span class="dump-date">UNI'S FRIENDS</span>
+                </div>
+
+                <!-- 3. VIDEO 1 (HTML5 <video>) -->
+                <div class="dump-polaroid" data-type="video" onclick="openGalModal(this)">
+                    <span class="video-badge">▶ VIDEO</span>
+                    <video muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                        <source src="video/myclip3.mp4" type="video/mp4">
+                    </video>
+                    <span class="dump-caption"> quality time with my people 🎥</span>
+                    <span class="dump-date">MINI VLOG</span>
+                </div>
+
+                <!-- 4. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <div class="dump-tape dark"></div>
+                    <img src="images/gal3.png" alt="Memory 3">
+                    <span class="dump-caption">celebrate izyan's birhtday</span>
+                    <span class="dump-date">NOVEMBER BABY</span>
+                </div>
+
+                <!-- 5. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <span class="dump-sticker">⭐</span>
+                    <img src="images/gal4.png" alt="Memory 4">
+                    <span class="dump-caption"> coffee date</span>
+                    <span class="dump-date"> MY CLOSE FRIENDS </span>
+                </div>
+
+                <!-- 6. VIDEO 2 (HTML5 <video>) -->
+                <div class="dump-polaroid" data-type="video" onclick="openGalModal(this)">
+                    <div class="dump-tape"></div>
+                    <span class="video-badge">▶ VIDEO</span>
+                    <video muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                        <source src="video/myclip4.mp4" type="video/mp4">
+                    </video>
+                    <span class="dump-caption">fun moments 🎞️</span>
+                    <span class="dump-date">TAKAH PENGKOI </span>
+                </div>
+
+                <!-- 7. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <img src="images/gal5.png" alt="Memory 5">
+                    <span class="dump-caption">girls day out!</span>
+                    <span class="dump-date">MY TEAM ASSIGNMENTS</span>
+                </div>
+
+                <!-- 8. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <div class="dump-tape dark"></div>
+                    <img src="images/gal6.png" alt="Memory 6">
+                    <span class="dump-caption">memory high schools</span>
+                    <span class="dump-date">MY OLD FRIENDS </span>
+                </div>
+
+                <!-- 9. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <span class="dump-sticker">🌸</span>
+                    <img src="images/gal7.png" alt="Memory 7">
+                    <span class="dump-caption">my parents</span>
+                    <span class="dump-date"> UMI ABAH</span>
+                </div>
+
+                <!-- 10. VIDEO 3 (HTML5 <video>) -->
+                <div class="dump-polaroid" data-type="video" onclick="openGalModal(this)">
+                    <span class="video-badge">▶ VIDEO</span>
+                    <video muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                        <source src="video/myclip5.mp4" type="video/mp4">
+                    </video>
+                    <span class="dump-caption">core memory ♡</span>
+                    <span class="dump-date"> WITH MY FAV PERSON ♡</span>
+                </div>
+
+                <!-- 11. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <div class="dump-tape"></div>
+                    <img src="images/gal8.png" alt="Memory 8">
+                    <span class="dump-caption">random dump</span>
+                    <span class="dump-date">INTERN'S LIFE</span>
+                </div>
+
+                <!-- 12. GAMBAR -->
+                <div class="dump-polaroid" data-type="photo" onclick="openGalModal(this)">
+                    <span class="dump-sticker">🤎</span>
+                    <img src="images/gal9.png" alt="Memory 9">
+                    <span class="dump-caption">forever grateful</span>
+                    <span class="dump-date">AISY AND PIYAA</span>
+                </div>
+
+                <!-- 10. VIDEO 3 (HTML5 <video>) -->
+                <div class="dump-polaroid" data-type="video" onclick="openGalModal(this)">
+                    <span class="video-badge">▶ VIDEO</span>
+                    <video muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                        <source src="video/myclip6.mp4" type="video/mp4">
+                    </video>
+                    <span class="dump-caption"> ♡</span>
+                    <span class="dump-date"> ME</span>
+                </div>
+
+            </div>
+
+            <!-- Anchor Link ke Atas -->
+            <div style="text-align: center;">
+                <a href="#top" class="back-to-top">↑ Back to Top</a>
+            </div>
+
+        </div>
+
+        <!-- LIGHTBOX MODAL UNTUK TENGOK GAMBAR / VIDEO PENUH -->
+        <div id="galLightboxModal" class="gal-modal" hidden onclick="if(event.target===this) closeGalModal()">
+            <div class="gal-modal-box">
+                <button type="button" class="gal-modal-close" onclick="closeGalModal()">&times;</button>
+                <div id="galModalMediaContainer"></div>
+                <h3 id="galModalCaption" class="gal-modal-caption"></h3>
+                <p id="galModalSub" class="gal-modal-sub"></p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 25px 0;">
+        <p>&copy; 2026 PORTFOLIO ALISS ALISHA . All Rights Reserved.</p>
+        <p><small>Last Updated: October 2026</small></p>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script>
+        // 1. JAM & TARIKH
+        function kemaskiniMasa() {
+            const masaSekarang = new Date();
+            const pilihanTarikh = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' };
+            const tarikhFormat = masaSekarang.toLocaleDateString('en-US', pilihanTarikh);
+            const jamFormat = masaSekarang.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            document.getElementById('tarikh').innerText = tarikhFormat;
+            document.getElementById('jam').innerText = jamFormat;
+        }
+        kemaskiniMasa();
+        setInterval(kemaskiniMasa, 1000);
+
+        
+
+        // 3. FILTER PHOTOS / VIDEOS
+        function filterGallery(type, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active-filter'));
+            btn.classList.add('active-filter');
+
+            document.querySelectorAll('.dump-polaroid').forEach(card => {
+                if (type === 'all' || card.getAttribute('data-type') === type) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 4. POP-UP LIGHTBOX GAMBAR & VIDEO
+        function openGalModal(card) {
+            const type = card.getAttribute('data-type');
+            const caption = card.querySelector('.dump-caption').innerText;
+            const sub = card.querySelector('.dump-date').innerText;
+            const container = document.getElementById('galModalMediaContainer');
+
+            container.innerHTML = '';
+
+            if (type === 'photo') {
+                const imgSrc = card.querySelector('img').src;
+                const imgEl = document.createElement('img');
+                imgEl.src = imgSrc;
+                imgEl.className = 'gal-modal-media';
+                container.appendChild(imgEl);
+            } else if (type === 'video') {
+                const vidSrc = card.querySelector('video source').src;
+                const vidEl = document.createElement('video');
+                vidEl.src = vidSrc;
+                vidEl.className = 'gal-modal-media';
+                vidEl.controls = true;
+                vidEl.autoplay = true;
+                container.appendChild(vidEl);
+            }
+
+            document.getElementById('galModalCaption').innerText = caption;
+            document.getElementById('galModalSub').innerText = sub;
+            document.getElementById('galLightboxModal').hidden = false;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGalModal() {
+            const container = document.getElementById('galModalMediaContainer');
+            container.innerHTML = ''; // Hentikan video bila modal ditutup
+            document.getElementById('galLightboxModal').hidden = true;
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modal = document.getElementById('galLightboxModal');
+                if (!modal.hidden) {
+                    closeGalModal();
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
