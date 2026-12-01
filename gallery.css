@@ -1,0 +1,330 @@
+/* Background Khas untuk Gallery */
+body {
+    background-image: url('../images/pinkstar.png');
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* =========================================================
+   GALLERY PAGE STYLING (css/gallery.css)
+   Gaya Scattered Polaroid Photo & Video Dump + Pop-Up Hover
+   Tema: Cream (#fcf8f6), Soft Pink (#f4c9d6), Dark Brown (#3e2723)
+   ========================================================= */
+
+.gallery-wrapper {
+    position: relative;
+    background-color: #fcf8f6;
+    max-width: 960px;
+    margin: 20px auto 40px auto;
+    padding: 40px 38px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.12);
+    font-family: 'Montserrat', sans-serif;
+    color: #3e2723;
+}
+
+/* Tajuk Atas Halaman */
+.gal-header-text {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.gal-subtitle {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #8d6e63;
+    margin-bottom: 5px;
+}
+
+.gal-main-title {
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #3e2723;
+    margin: 0 0 8px 0;
+}
+
+.gal-tagline {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    color: #8d6e63;
+    margin: 0;
+}
+
+/* Butang Filter (All / Photos / Videos) */
+.gal-filter-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: #fdf6f8;
+    border: 1.5px solid #e0c4be;
+    color: #3e2723;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active-filter {
+    background-color: #3e2723;
+    border-color: #3e2723;
+    color: #f4c9d6;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   PAPAN SCATTERED POLAROID DUMP (GAMBAR & VIDEO)
+   ========================================================= */
+.dump-board {
+    background-color: #f9f1ee;
+    background-image: radial-gradient(#e4d0cb 1px, transparent 1px);
+    background-size: 18px 18px;
+    border: 2px dashed #e0c4be;
+    border-radius: 20px;
+    padding: 36px 26px;
+    margin-bottom: 28px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px 20px;
+    align-items: start;
+}
+
+/* Kad Polaroid Individu */
+.dump-polaroid {
+    position: relative;
+    background-color: #ffffff;
+    padding: 10px 10px 18px 10px;
+    border-radius: 4px;
+    border: 1px solid #ebd9d5;
+    box-shadow: 0 8px 18px rgba(62, 39, 35, 0.13);
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+/* Gaya Berterabur (Sudut Senget & Offset Berbeza Setiap Kad) */
+.dump-polaroid:nth-child(4n+1) { transform: rotate(-3.5deg) translateY(4px); }
+.dump-polaroid:nth-child(4n+2) { transform: rotate(2.8deg) translateY(-6px); }
+.dump-polaroid:nth-child(4n+3) { transform: rotate(-2.2deg) translateY(8px); }
+.dump-polaroid:nth-child(4n+4) { transform: rotate(3.6deg) translateY(-3px); }
+
+/* Efek Hover Pop-Up ke Atas Bila Arrow Lalu */
+.dump-polaroid:hover {
+    transform: rotate(0deg) translateY(-14px) scale(1.08) !important;
+    z-index: 25;
+    box-shadow: 0 18px 34px rgba(62, 39, 35, 0.25);
+    border-color: #3e2723;
+}
+
+/* Media di Dalam Polaroid (Gambar & Video) */
+.dump-polaroid img,
+.dump-polaroid video {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #f0e4e1;
+    background-color: #2c1c19;
+}
+
+/* Lencana Video Kecil di Bucu Polaroid Video */
+.video-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: rgba(62, 39, 35, 0.88);
+    color: #f4c9d6;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    border: 1px solid #f4c9d6;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* Washi Tape & Pelekat Hiasan */
+.dump-tape {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    width: 66px;
+    height: 18px;
+    background-color: rgba(244, 201, 214, 0.85);
+    border-left: 2px dotted rgba(62, 39, 35, 0.2);
+    border-right: 2px dotted rgba(62, 39, 35, 0.2);
+    z-index: 3;
+}
+
+.dump-tape.dark {
+    background-color: rgba(141, 110, 99, 0.72);
+    transform: translateX(-50%) rotate(4deg);
+}
+
+.dump-sticker {
+    position: absolute;
+    top: -12px;
+    right: -8px;
+    font-size: 18px;
+    z-index: 4;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.15));
+}
+
+/* Kapsyen Pendek Tulisan Tangan di Bawah Polaroid */
+.dump-caption {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 18px;
+    font-weight: 600;
+    color: #3e2723;
+    margin-top: 9px;
+    line-height: 1.1;
+}
+
+.dump-date {
+    display: block;
+    font-size: 9.5px;
+    font-weight: 600;
+    color: #8d6e63;
+    margin-top: 2px;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   LIGHTBOX MODAL UNTUK TENGOK GAMBAR / VIDEO BESAR
+   ========================================================= */
+.gal-modal[hidden] {
+    display: none !important;
+}
+
+.gal-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(35, 22, 18, 0.88);
+}
+
+.gal-modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    background-color: #fcf8f6;
+    border: 2px solid #f4c9d6;
+    border-radius: 18px;
+    padding: 24px 26px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    animation: popInModal 0.28s ease;
+}
+
+@keyframes popInModal {
+    from { opacity: 0; transform: scale(0.93); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.gal-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid #3e2723;
+    background-color: #f4c9d6;
+    color: #3e2723;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.25s;
+}
+
+.gal-modal-close:hover {
+    background-color: #3e2723;
+    color: #fcf8f6;
+}
+
+.gal-modal-media {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    background-color: #2c1c19;
+    border-radius: 12px;
+    border: 2px solid #ebd9d5;
+    margin-bottom: 12px;
+}
+
+.gal-modal-caption {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    font-weight: 700;
+    color: #3e2723;
+    margin: 0 0 4px 0;
+}
+
+.gal-modal-sub {
+    font-size: 12px;
+    color: #8d6e63;
+    margin: 0;
+}
+
+/* Responsif Tablet & Telefon */
+@media screen and (max-width: 850px) {
+    .dump-board {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .gallery-wrapper, .container {
+        width: 92% !important;
+        padding: 22px 16px !important;
+        margin: 15px auto !important;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    .gallery-grid, .polaroid-dump {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 16px !important;
+    }
+
+    .gallery-item, .polaroid-item {
+        position: static !important;
+        width: 100% !important;
+        transform: rotate(0deg) !important;
+        margin: 0 !important;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .gallery-grid, .polaroid-dump {
+        grid-template-columns: 1fr !important;
+    }
+}

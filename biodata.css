@@ -1,0 +1,351 @@
+/* Background Khas untuk Biodata (W3Schools External CSS) */
+body {
+    background-image: url('../images/pinkstar.png');
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* =================================
+   BIODATA PAGE DESIGN
+================================= */
+
+.biodata-card {
+    display: block;
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 45px;
+    background-color: #F7F0E8;
+    color: #38251F;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* PAGE TITLE */
+
+.biodata-label {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.biodata-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 0;
+    color: #38251F;
+}
+
+.biodata-subtitle {
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 40px;
+}
+
+
+/* PROFILE SECTION */
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.profile-image {
+    flex: 0 0 250px;
+    text-align: center;
+}
+
+.profile-image img {
+    display: block;
+    width: 500px;
+    height: 450px;
+    object-fit: cover;
+    border: 4px solid #EFCBD3;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(56,37,31,0.15);
+    transition: transform 0.3s ease;
+}
+
+.profile-image img:hover {
+    transform: scale(1.03);
+}
+
+.image-hint {
+    font-size: 10px;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+
+/* INTRODUCTION */
+
+.profile-introduction {
+    flex: 1;
+    max-width: 430px;
+}
+
+.intro-small {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.profile-introduction h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin: 12px 0;
+    color: #38251F;
+}
+
+.profile-introduction > p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.motto-box {
+    background-color: #EFCBD3;
+    padding: 14px;
+    margin-top: 20px;
+    border-left: 4px solid #38251F;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.student-tag {
+    display: inline-block;
+    font-size: 10px !important;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 9px 14px;
+    border: 1px solid #38251F;
+    margin-top: 15px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #38251F;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.section-heading span {
+    font-size: 17px;
+}
+
+.section-description {
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+
+/* BIODATA TABLE */
+
+.biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #38251F;
+}
+
+.biodata-table caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    padding: 12px 0;
+}
+
+.biodata-table th {
+    background-color: #EFCBD3;
+    color: #38251F;
+    padding: 16px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 13px;
+    border: 1px solid #38251F;
+}
+
+.biodata-table td {
+    padding: 16px;
+    border: 1px solid #38251F;
+}
+
+.biodata-table td:first-child {
+    width: 35%;
+    background-color: #EFCBD3;
+    font-weight: 700;
+}
+
+.biodata-table td:last-child {
+    background-color: #F7F0E8;
+}
+
+.biodata-table tr {
+    transition: 0.3s ease;
+}
+
+.biodata-table tbody tr:hover td {
+    background-color: #EFCBD3;
+}
+
+
+/* HOBBIES */
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.hobbies-grid li {
+    background-color: #EFCBD3;
+    padding: 15px;
+    border: 1px solid #38251F;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.hobbies-grid li:hover {
+    transform: translateY(-3px);
+}
+
+
+/* LANGUAGES */
+
+.language-list {
+    padding-left: 25px;
+    margin-top: 20px;
+}
+
+.language-list li {
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #EFCBD3;
+    border: 1px solid #38251F;
+    font-size: 13px;
+}
+
+.language-list span {
+    float: right;
+    font-style: italic;
+}
+
+
+/* BACK TO TOP */
+
+.back-top-container {
+    text-align: center;
+    margin-top: 40px;
+}
+/* =========================================================
+           AESTHETIC BACK TO TOP BUTTON (W3Schools CSS Buttons)
+           ========================================================= */
+        .back-to-top {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 10px 26px;
+            background-color: #f4c9d6;      /* Soft Peony Pink */
+            color: #3e2723;                 /* Dark Brown */
+            font-family: 'Cinzel', serif;   /* Font klasik sedondon dengan tajuk */
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none !important; /* <-- INI YANG HILANGKAN GARISAN BAWAH */
+            border-radius: 30px;            /* Bucu bulat bentuk pill */
+            border: 1.5px solid #e8b4c4;
+            box-shadow: 0 4px 12px rgba(62, 39, 35, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background-color: #3e2723;      /* Bertukar coklat gelap bila disentuh */
+            color: #fcf8f6;                 /* Teks bertukar krim */
+            transform: translateY(-3px);    /* Efek terapung naik sedikit */
+            box-shadow: 0 6px 15px rgba(62, 39, 35, 0.2);
+        }
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .biodata-card {
+        width: 94%;
+        padding: 22px;
+    }
+
+    .profile-section {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .profile-image {
+        flex-basis: auto;
+    }
+
+    .profile-image img {
+        width: 260px;
+        height: 350px;
+        max-width: 100%;
+    }
+
+    .profile-introduction {
+        max-width: 100%;
+    }
+
+    .biodata-table td {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        font-size: 20px;
+    }
+
+}
+@media screen and (max-width: 850px) {
+    .biodata-wrapper, .bio-card, .biodata-container, .container {
+        width: 92% !important;
+        max-width: 100% !important;
+        padding: 22px 16px !important;
+        margin: 15px auto !important;
+    }
+
+    .bio-grid, .bio-top-section, .biodata-content, .profile-section {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        gap: 18px !important;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
